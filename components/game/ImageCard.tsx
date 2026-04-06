@@ -30,6 +30,7 @@ export const ImageCard = ({ image, showFeedback, feedbackType }: ImageCardProps)
             className="object-cover"
             priority
             quality={90}
+            sizes="(max-width: 768px) 100vw, 448px"
           />
         </motion.div>
       </AnimatePresence>
